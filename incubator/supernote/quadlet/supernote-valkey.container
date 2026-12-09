@@ -5,7 +5,7 @@ Requires=homelab-secrets.service
 PartOf=homelab-supernote.target
 
 [Container]
-Image=docker.io/valkey/valkey:9.1.2@sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd
+Image=docker.io/valkey/valkey:9.2.2@sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91
 Pull=missing
 ContainerName=supernote-valkey
 User=1000:1000
