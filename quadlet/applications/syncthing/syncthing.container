@@ -5,7 +5,7 @@ Requires=homelab-secrets.service
 PartOf=homelab-syncthing.target
 
 [Container]
-Image=docker.io/syncthing/syncthing:2.1.6@sha256:4d0281bdcb4ed9baf503d251d0544ddd856f49fce3f114056257ae172b7fb670
+Image=docker.io/syncthing/syncthing:2.2.0@sha256:49a99e4b6c1304ecd7b726a0fc04c6481a51aa47b5b1cecfb7b595f2ef4f9078
 Pull=missing
 ContainerName=syncthing
 User=1000:1000
